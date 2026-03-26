@@ -5,6 +5,7 @@ import AddTask from "./components/AddTask";
 import TodoList from "./components/TodoList";
 import { v4 as uuidv4 } from 'uuid';
 import Todoend from "./components/Todoend";
+import { Analytics } from "@vercel/analytics/next";
 
 export default function Home() {
   const[Todos,SetTodos]=useState([]);
@@ -25,7 +26,7 @@ export default function Home() {
           Todo App
         </h1>
         {/* Input tag */}
-        <AddTask AddTodo={AddTodo} SetTodos={SetTodos} />
+        <AddTask AddTodo={AddTodo} SetTodos={SetTodos}/>
       </div>
       {/* todo table */}
       <div className="">
